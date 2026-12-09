@@ -1,0 +1,31 @@
+{
+  "dataset": "PneumoniaMNIST",
+  "size": "28x28",
+  "fuente": "medmnist",
+  "version_medmnist": "3.0.2",
+  "clase_pos": "pneumonia (etiqueta original 1)",
+  "clase_neg": "normal (etiqueta original 0)",
+  "particiones": {
+    "train": {
+      "n": 4708,
+      "normal": 1214,
+      "pneumonia": 3494,
+      "sha256_img": "f148a9458de15174626dad80fe3e63c0e7fe3c6c93ff7f5448296682136593cd",
+      "sha256_labels": "af4f2f65224e07707aacfe6e16532695e3b4e4f01ffb73fd019f290d7a55c0ef"
+    },
+    "val": {
+      "n": 524,
+      "normal": 135,
+      "pneumonia": 389,
+      "sha256_img": "94d9d5407e4b06d9ebfad7863cb3db9d01a59d3bd30b73dfc7d22ab5f6e7a2c3",
+      "sha256_labels": "e55bc898aea31e0093219c282e6c8f129887451466df492d840fdf7e3e1de8d2"
+    },
+    "test": {
+      "n": 624,
+      "normal": 234,
+      "pneumonia": 390,
+      "sha256_img": "419b27b3858259a277dd374bcf98a5508d29244a015e220189e343012bc99ebf",
+      "sha256_labels": "1311421a7e21400535d8b9d925647a1d58312cc7536a8be6568a6fb80bc5f001"
+    }
+  }
+}

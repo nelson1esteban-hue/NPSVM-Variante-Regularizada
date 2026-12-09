@@ -1,0 +1,17 @@
+{
+  "completo": true,
+  "modelos_finales": [
+    "SVM",
+    "NPSVM",
+    "NPSVM_mod",
+    "TBSVM",
+    "TWSVM"
+  ],
+  "modelos_solicitados": [
+    "SVM",
+    "TWSVM",
+    "TBSVM",
+    "NPSVM",
+    "NPSVM_mod"
+  ]
+}

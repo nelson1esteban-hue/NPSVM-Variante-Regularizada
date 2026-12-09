@@ -1,0 +1,88 @@
+CAPÍTULO 6 — PNEUMONIAMNIST RBF (Python / Windows / VS Code)
+=========================================================
+Proyecto independiente del código lineal y del capítulo 5.
+
+1. Descomprimir el ZIP. Abrir esta carpeta en VS Code.
+2. En una terminal PowerShell, ejecutar:
+   .\INSTALAR.bat
+   .\AUTOPRUEBA.bat
+   .\PRUEBA_RAPIDA.bat
+3. Si el piloto termina correctamente, ejecutar:
+   .\EJECUTAR_FORMAL.bat
+   El piloto usa una submuestra de entrenamiento y validación y NO evalúa TEST.
+   Sus resultados no son publicables. El modo formal usa todas las imágenes.
+4. Para recuperar una ejecución interrumpida, ejecutar de nuevo el mismo comando.
+   Se conservan configuraciones válidas y resultados finales. Las configuraciones
+   fallidas vuelven a intentarse. No borrar los archivos checkpoint*.json.
+5. Cuando termine el modo formal, ejecutar:
+   .\COMPRIMIR_RESULTADOS.bat
+   Enviar el ZIP Resultados_Cap6_RBF_*.zip para auditar los resultados.
+
+Si se quiere correr por modelo, secuencialmente dentro de la misma carpeta:
+   .\EJECUTAR_FORMAL.bat --modelos NPSVM,NPSVM_mod
+   .\EJECUTAR_FORMAL.bat --modelos SVM,TWSVM,TBSVM
+No ejecutar simultáneamente dos procesos sobre la misma carpeta de salida.
+Para más iteraciones en configuraciones no convergidas:
+   .\EJECUTAR_FORMAL.bat --max-iter 50000
+Los .bat tienen dos hilos por defecto. Se puede usar --hilos 4 si hay recursos.
+RBF completo usa matrices densas de aproximadamente 5232 x 5232 (una matriz
+float64 ocupa ~209 MiB), con varias copias y memoria temporal del solver.
+Se recomienda 16 GB de RAM o más; evitar competir por memoria con capítulo 5.
+No se garantiza duración ni convergencia de todas las configuraciones.
+
+PROTOCOLO
+- Mismas particiones oficiales que el experimento lineal: 4708 TRAIN, 524 VAL,
+  624 TEST. Reajuste de modelo y preprocesamiento sobre 5232 TRAIN+VAL.
+- Se compara la huella SHA-256 de imágenes y etiquetas con la auditoría lineal
+  incluida. No se redefine la partición ni se ajusta PCA con TEST.
+- 28x28, división por 255, StandardScaler, PCA(48), whiten=True,
+  randomized, random_state=2026. Semilla de PCA y estimación de sigma;
+  no se usa para redefinir particiones. Se mantiene el protocolo previo,
+  cuya adaptación frente al 80/20 del anteproyecto requiere aprobación.
+- RBF K(x,z)=exp(-||x-z||²/(2*sigma²)). Sigma base = mediana de distancias
+  positivas en una muestra de hasta 180 observaciones de ajuste (semilla 2026).
+  Factores de sigma: 0.5, 1, 2. Se reestima sigma base con TRAIN+VAL en ajuste final.
+- C={0.25,1}. SVM: 6 configuraciones; TWSVM: 6; TBSVM: 12;
+  NPSVM: 12; NPSVM_mod: 12. Total: 48 configuraciones de validación.
+  NPSVM: C1=C2=Cprox; C3=C4=Csep; epsilon=0.05 fijo.
+  TBSVM: lambda={0.25,1}; c1=c2=C, c3=c4=lambda.
+- Selección: mayor BACCU, mayor F1, menores C, D y factor sigma.
+- Evaluación: ACCU, BACCU, F1, AUC, sensibilidad, especificidad, TN/FP/FN/TP.
+  Las métricas CSV están en fracciones (multiplicar por 100 para porcentaje).
+
+FORMULACIONES Y SOLUCIÓN NUMÉRICA
+- SVM: SVC RBF de scikit-learn.
+- NPSVM: pérdida epsilon-insensible y margen orientado, regularizador
+  a^T K a / 2. NPSVM_mod agrega únicamente b²/2. Holguras eliminadas
+  mediante sus valores mínimos, sin cambiar el problema de optimización.
+  Distancia |K(x,C)a+b|/sqrt(a^T K a), empate +1. Ambas variantes usan
+  el mismo kernel base y geometría en el RKHS; no se usa K+1 en la norma.
+- TWSVM y TBSVM: extensión de H y G a matrices kernel aumentadas del
+  capítulo 3, con pérdida cuadrática propia y margen de clase contraria.
+  Regularizador lambda*(||a||²+b²)/2 para TBSVM. Para TWSVM se introduce
+  explícitamente delta=1e-4 sobre el vector aumentado para estabilizar
+  singularidad y elegir una solución; es TWSVM estabilizado, no reproducción
+  exacta del objetivo sin regularización. Debe declararse en la tesis.
+  Distancia normalizada en la representación empírica K(x,C), por ||a||.
+- ADMM espectral para los modelos no paralelos. Gram completo, sin Nyström
+  ni submuestreo del entrenamiento formal. Valores propios por debajo de
+  1e-12*max(1,lambda_max(K)) se tratan como cero para estabilidad numérica.
+  Esta tolerancia queda registrada; no se afirma aritmética exacta.
+- Se auditan factibilidad de la formulación reducida, brecha primal-dual
+  relativa, estacionariedad, consenso y norma positiva; umbral 2e-3 para
+  brecha y residuos. Las configuraciones no convergidas se marcan fallidas;
+  no se usa TEST de un modelo hasta completar su rejilla de validación.
+  El piloto y autoprueba no certifican el caso real completo.
+- Tiempo de entrenamiento con perf_counter (transcurrido) y process_time
+  (CPU de proceso). La preparación espectral compartida se registra por
+  separado y también como costo imputado por modelo en tiempo total de
+  ajuste. No confundir estos tiempos con los de CLARABEL del experimento lineal.
+  Una medición no demuestra superioridad sistemática de eficiencia.
+
+ARCHIVOS
+config.json, equipo.json, dataset_auditoria.json: reproducibilidad.
+seleccion.csv, mejores_validacion.json: selección de parámetros.
+checkpoint_seleccion.json: resultados por configuración y diagnósticos.
+checkpoint_final.json: resultados, predicciones y diagnósticos finales.
+resultados.csv, predicciones_test.csv: tablas para la tesis.
+estado.json: indica si los cinco modelos terminaron.

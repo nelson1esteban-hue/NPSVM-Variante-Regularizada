@@ -1,0 +1,28 @@
+{
+  "version": "cap6-v1.0",
+  "modo": "formal",
+  "kernel": "lineal",
+  "pca": 48,
+  "semilla": 2026,
+  "epsilon": 0.05,
+  "regla": "geometrica",
+  "max_iter": 50000,
+  "c": [
+    0.25,
+    1.0
+  ],
+  "sigma_factores": [
+    1.0
+  ],
+  "modelos": [
+    "NPSVM",
+    "NPSVM-R"
+  ],
+  "piloto_train": 240,
+  "piloto_val": 100,
+  "data_hash": {
+    "train": "f148a9458de15174626dad80fe3e63c0e7fe3c6c93ff7f5448296682136593cd",
+    "val": "94d9d5407e4b06d9ebfad7863cb3db9d01a59d3bd30b73dfc7d22ab5f6e7a2c3",
+    "test": "419b27b3858259a277dd374bcf98a5508d29244a015e220189e343012bc99ebf"
+  }
+}

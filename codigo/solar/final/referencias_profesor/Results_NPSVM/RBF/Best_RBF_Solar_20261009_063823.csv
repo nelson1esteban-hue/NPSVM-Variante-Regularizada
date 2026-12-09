@@ -1,0 +1,4 @@
+BestMetric,Epsilon,C_exp,C_value,Sigma_exp,Sigma_value,BACCU_mean,BACCU_std,AUC_mean,AUC_std,ACCU_mean,ACCU_std,F1_mean,F1_std
+BACCU,0.05,-7,0.0078125,-7,0.0078125,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+AUC,0.05,-7,0.0078125,-7,0.0078125,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+ACCU,0.05,-7,0.0078125,-7,0.0078125,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN

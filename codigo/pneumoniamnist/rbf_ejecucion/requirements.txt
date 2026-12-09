@@ -1,0 +1,7 @@
+numpy>=1.26,<3
+scipy>=1.12,<2
+scikit-learn>=1.4,<2
+medmnist==3.0.2
+Pillow>=10,<13
+threadpoolctl>=3,<4
+filelock>=3,<4

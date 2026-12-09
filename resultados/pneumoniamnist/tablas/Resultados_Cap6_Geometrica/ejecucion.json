@@ -1,0 +1,26 @@
+{
+  "version": "cap6-v1.0",
+  "finalizada_utc": "2026-11-29T05:57:15.342952+00:00",
+  "modo": "formal",
+  "aviso": "Revisar incidencias y la completitud antes de redactar resultados",
+  "versiones": {
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1",
+    "cvxpy": "1.9.4",
+    "clarabel": "0.11.1",
+    "medmnist": "3.0.2",
+    "scipy": "1.18.1"
+  },
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "plataforma": "Windows-10-10.0.19045-SP0",
+  "modelos_implementados": [
+    "NPSVM",
+    "NPSVM-R",
+    "SVM"
+  ],
+  "modelos_pendientes": [
+    "TWSVM",
+    "TBSVM"
+  ]
+}

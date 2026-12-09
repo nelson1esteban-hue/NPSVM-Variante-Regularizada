@@ -1,0 +1,11 @@
+{
+  "archivos": [
+    "Results_NPSVM_mod/RBF/Results_RBF_Solar_20261016_010925.mat",
+    "Results_NPSVM/RBF/Results_RBF_Solar_20261010_123132.mat",
+    "Results_NPSVM_mod/Linear/Results_Linear_Solar_20260930_171438.mat",
+    "Results_NPSVM/Linear/Results_Linear_Solar_20261007_164051.mat",
+    "Results_NPSVM/RBF/Results_RBF_Solar_20261009_063823.mat"
+  ],
+  "sha256_perm_0": "1dcbe717114b2763d2acd967279f7b53856dd8110f819d94e646edec295f4ed2",
+  "n": 1389
+}

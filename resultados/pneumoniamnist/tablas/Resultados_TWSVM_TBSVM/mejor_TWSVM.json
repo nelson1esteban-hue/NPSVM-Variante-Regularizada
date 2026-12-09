@@ -1,0 +1,49 @@
+{
+  "Modelo": "TWSVM",
+  "C_holgura": 0.25,
+  "Estado": "ok",
+  "Error": "",
+  "lambda": 0.0,
+  "BACCU_val": 0.9547938684185471,
+  "F1_val": 0.9714285714285714,
+  "Accuracy_val": 0.9580152671755725,
+  "segundos": 1.0794058999999834,
+  "diagnosticos": [
+    {
+      "clase": 1,
+      "estado": "optimal",
+      "objetivo_primal": 131.89351022788014,
+      "objetivo_dual_estimado": 131.8935102305647,
+      "gap_relativo_estimado": 1.0138503533486784e-11,
+      "violacion_primal": 2.2316781755904458e-10,
+      "violacion_dual": 4.979916479186386e-11,
+      "estacionariedad_u_relativa": 1.842002280499783e-10,
+      "estacionariedad_xi": 1.0495644142991469e-10,
+      "complementariedad_max": 2.780492636885189e-08,
+      "norma_w": 0.4223857300455492,
+      "b": -0.26676822167937686,
+      "rango_Q": 49,
+      "iteraciones": 9,
+      "segundos_solver": 0.0847959,
+      "advertencias": []
+    },
+    {
+      "clase": -1,
+      "estado": "optimal",
+      "objetivo_primal": 104.2377637969647,
+      "objetivo_dual_estimado": 104.23776465635174,
+      "gap_relativo_estimado": 4.102565343319027e-09,
+      "violacion_primal": 1.1243843065498919e-09,
+      "violacion_dual": 2.7530799862063304e-10,
+      "estacionariedad_u_relativa": 2.1616288216136303e-09,
+      "estacionariedad_xi": 4.18675899505061e-10,
+      "complementariedad_max": 2.0083557537840892e-08,
+      "norma_w": 0.6301804672400199,
+      "b": 1.0137699825393585,
+      "rango_Q": 49,
+      "iteraciones": 12,
+      "segundos_solver": 0.3945194,
+      "advertencias": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "Modelo": "NPSVM-R",
+  "num_hiperplanos": 2,
+  "diagnosticos": [
+    {
+      "clase": 1,
+      "estado": "optimal",
+      "objetivo_primal": 255.77533688619067,
+      "objetivo_dual": 255.77533705683334,
+      "gap_relativo": 3.329283778528213e-10,
+      "residuo_b": 7.038019255167782e-07,
+      "violacion_primal": 2.282431132982765e-09,
+      "norma_w": 0.5931422492465769,
+      "iteraciones": 19,
+      "segundos_solver": 2.2084632,
+      "advertencias": []
+    },
+    {
+      "clase": -1,
+      "estado": "optimal",
+      "objetivo_primal": 153.23695182619946,
+      "objetivo_dual": 153.23695179898095,
+      "gap_relativo": 8.85229753239723e-11,
+      "residuo_b": 1.2872009014230912e-07,
+      "violacion_primal": 9.477874041152745e-11,
+      "norma_w": 0.7952280170061268,
+      "iteraciones": 17,
+      "segundos_solver": 1.461925,
+      "advertencias": []
+    }
+  ]
+}

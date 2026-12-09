@@ -1,0 +1,16 @@
+{
+  "version": "cap6-twin-v1.0",
+  "modo": "formal",
+  "completa": true,
+  "versiones": {
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1",
+    "cvxpy": "1.9.4",
+    "clarabel": "0.11.1",
+    "medmnist": "3.0.2",
+    "scipy": "1.18.1"
+  },
+  "referencia": "resultados_cap6_formal_lineal",
+  "aviso": "Auditar junto al código original"
+}

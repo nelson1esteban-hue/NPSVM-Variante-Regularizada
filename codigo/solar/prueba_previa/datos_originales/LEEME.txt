@@ -1,0 +1,1 @@
+Colocar x18data.mat ORIGINAL con X,Y (y perm si disponible). No colocar Results_Linear_Solar ni Results_RBF_Solar. Sin este archivo solo se permite diagnostico con benchmark o ejecucion provisional explicita.

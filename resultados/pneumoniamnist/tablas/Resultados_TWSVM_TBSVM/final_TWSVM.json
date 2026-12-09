@@ -1,0 +1,22 @@
+{
+  "Modelo": "TWSVM",
+  "Modo": "formal",
+  "Kernel": "lineal",
+  "PCA": 48,
+  "C_holgura": 0.25,
+  "N_train_final": 5232,
+  "N_test": 624,
+  "segundos_fit": 0.784573900000396,
+  "Estado": "ok",
+  "Accuracy": 0.8685897435897436,
+  "BACCU": 0.8316239316239316,
+  "F1": 0.9030732860520094,
+  "Sensibilidad": 0.9794871794871794,
+  "Especificidad": 0.6837606837606838,
+  "TN": 160,
+  "FP": 74,
+  "FN": 8,
+  "TP": 382,
+  "AUC": 0.9308788078018847,
+  "lambda": 0.0
+}

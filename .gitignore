@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+# New experiment output directories; archived original ZIP and CSV files remain tracked.
+resultados_nuevos/
+resultados_RBF_INDEPENDIENTE/
+resultados_cap6_rbf_formal/
+resultados_cap6_rbf_piloto/

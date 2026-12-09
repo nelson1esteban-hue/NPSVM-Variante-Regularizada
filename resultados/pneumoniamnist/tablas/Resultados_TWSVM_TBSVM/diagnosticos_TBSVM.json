@@ -1,0 +1,38 @@
+[
+  {
+    "clase": 1,
+    "estado": "optimal",
+    "objetivo_primal": 147.46550769133117,
+    "objetivo_dual_estimado": 147.46550774940317,
+    "gap_relativo_estimado": 1.96234936739796e-10,
+    "violacion_primal": 1.8609761126152125e-09,
+    "violacion_dual": 2.9083335739699123e-10,
+    "estacionariedad_u_relativa": 9.568339313726963e-10,
+    "estacionariedad_xi": 5.459130915643228e-10,
+    "complementariedad_max": 9.903043773596769e-08,
+    "norma_w": 0.4192186547897125,
+    "b": -0.26517457596893895,
+    "rango_Q": 49,
+    "iteraciones": 8,
+    "segundos_solver": 0.0953457,
+    "advertencias": []
+  },
+  {
+    "clase": -1,
+    "estado": "optimal",
+    "objetivo_primal": 115.83403282495905,
+    "objetivo_dual_estimado": 115.834033175521,
+    "gap_relativo_estimado": 1.506704179464524e-09,
+    "violacion_primal": 3.3564583050466657e-10,
+    "violacion_dual": 1.0465589506125639e-10,
+    "estacionariedad_u_relativa": 8.637755297216889e-10,
+    "estacionariedad_xi": 1.6711346195741328e-10,
+    "complementariedad_max": 2.3720757986326245e-08,
+    "norma_w": 0.6358627158808593,
+    "b": 1.0193762316352337,
+    "rango_Q": 49,
+    "iteraciones": 12,
+    "segundos_solver": 0.5553088,
+    "advertencias": []
+  }
+]

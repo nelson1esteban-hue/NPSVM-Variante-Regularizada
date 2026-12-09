@@ -1,0 +1,37 @@
+ANEXOS CORREGIDOS — TESIS NPSVM (versión 18)
+
+OVERLEAF (opción recomendada)
+1. Conserva una copia de seguridad de tu proyecto.
+2. Sustituye el contenido del main.tex actual por main_corregido.tex.
+   Este archivo contiene los siete capítulos y los anexos integrados.
+   No añadas \input{Anexos_Completos} si usas esta opción.
+3. Sube las cinco imágenes PNG a figuras/anexos/, respetando la ruta.
+   No elimines las imágenes de los capítulos 2, 3 y 6 ni el logo.
+4. Compila dos veces.
+
+ALTERNATIVA: si has editado main.tex desde la versión 18, conserva tus cambios.
+Agrega \usepackage{listings} al preámbulo y reemplaza únicamente desde
+\appendix hasta antes de \end{document} con Anexos_Completos.tex.
+Sube las mismas cinco imágenes.
+
+PYTHON
+Descomprime el ZIP y abre su carpeta en VS Code. Ejecuta:
+    python -m pip install -r requirements_figuras.txt
+    python generar_figuras_anexos.py
+El script genera las cinco imágenes en figuras/anexos/ sin entrenar modelos.
+Los cuatro CSV de datos_figuras/ contienen los campos necesarios, extraídos
+sin modificar las métricas de las fuentes existentes:
+- metricas_cv10.csv: 64 filas elegidas por BACCU del consolidado final.
+- solar_lineal.csv y solar_rbf.csv: 2700 configuraciones formales cada uno,
+  extraídas del ZIP original de Solar, excluyendo pilotos.
+- pneumonia_confusion.csv: 10 filas con recuentos de las tablas de prueba
+  del capítulo 6, versión 18. Sensibilidad y especificidad se recalculan
+  a partir de los recuentos (sin redondeo intermedio).
+Los archivos originales de resultados se conservan intactos. Las copias CSV
+son subconjuntos para generar figuras, no reemplazan los historiales.
+Los nombres abreviados del Anexo D no son enlaces de descarga.
+
+VERIFICACIÓN
+Compilación independiente de los cuatro anexos con el preámbulo original
+más listings; no se compiló la tesis completa porque las demás imágenes
+se encuentran en el proyecto Overleaf del usuario.

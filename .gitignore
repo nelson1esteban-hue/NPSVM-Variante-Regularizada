@@ -17,3 +17,10 @@ Thumbs.db
 /codigo/**/resultados_RBF_INDEPENDIENTE/
 /codigo/**/resultados_cap6_rbf_formal/
 /codigo/**/resultados_cap6_rbf_piloto/
+/documentacion/*.aux
+/documentacion/*.out
+/documentacion/*.toc
+/documentacion/*.lof
+/documentacion/*.lot
+/documentacion/*.synctex.gz
+/documentacion/*.xdv

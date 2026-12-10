@@ -2,7 +2,7 @@
 
 **Nelson Esteban González Uribe — Ingeniería Civil Industrial, Universidad Diego Portales (2026).**
 
-Material complementario de la tesis *Variante Regularizada del Modelo Nonparallel Support Vector Machine (NPSVM)*. Esta copia de trabajo está preparada para revisión académica privada; aún no constituye una publicación ni una licencia de redistribución.
+Material complementario de la tesis *Variante Regularizada del Modelo Nonparallel Support Vector Machine (NPSVM)*. Material para revisión académica. El acceso depende de los permisos del repositorio; su disponibilidad no concede derechos de redistribución sobre materiales de terceros.
 
 ## Objetivo
 
@@ -32,7 +32,7 @@ Los máximos de CV10 se seleccionan por BACCU (y se conserva una selección inde
 | [resultados](resultados) | ZIP originales de las ejecuciones, nombrados según el Anexo D; resultados anteriores y consolidados separados. |
 | [figuras/anexos](figuras/anexos) | Programa, datos y cinco PNG complementarios. |
 | [referencias_historicas](referencias_historicas) | Material de comparación histórica, separado de resultados propios. |
-| [documentacion](documentacion) | PDF de la versión (19), fuente LaTeX, inventario, equivalencias y guías. |
+| [documentacion](documentacion) | Fuente compacta actual, PDF de comprobación, figuras recuperadas del PDF de Overleaf, versiones anteriores, inventario y guías. |
 
 ## Consultar resultados sin volver a entrenar
 
@@ -108,10 +108,8 @@ Las bases convencionales conservan las permutaciones disponibles y los índices 
 
 ## Trazabilidad y acceso
 
-**Aviso de auditoría (9 de diciembre de 2026):** se detectaron 33 índices de particiones omitidos por reglas de exclusión y archivos de texto con saltos de línea normalizados por Git. Las reglas se corrigieron; la restauración de los bytes originales y la actualización de la tesis todavía están pendientes de aplicar desde el respaldo verificado. Los ZIP experimentales siguen disponibles. El verificador puede fallar hasta completar esa restauración.
-
 Los 27 ZIP citados en el Anexo D y los dos ZIP adicionales de Solar se conservan con los bytes originales. [Equivalencias_resultados.csv](documentacion/Equivalencias_resultados.csv) relaciona nombres originales con nombres abreviados y sus SHA-256. [Inventario.csv](documentacion/Inventario.csv) registra la procedencia de cada copia o extracción. [Verificacion_preparacion.json](documentacion/Verificacion_preparacion.json) registra controles de preparación. El inventario conserva los identificadores originales para permitir la trazabilidad.
 
-La fuente LaTeX se incluye como referencia, no como un proyecto Overleaf autónomo: las figuras originales de capítulos previos no se recuperaron íntegramente. No incluye credenciales de publicación creadas para este repositorio. No publicar el material de terceros, datos, permutaciones históricas o resultados de referencia sin comprobar derechos y permisos. Mantener el repositorio privado y compartir acceso únicamente con revisores autorizados; no se asigna una licencia abierta a material ajeno.
+`documentacion/main.tex` contiene la versión compacta; `documentacion/Tesis.pdf` es su comprobación local de 173 páginas con Arimo como sustituto de Arial. El PDF real de Overleaf de 184 páginas y su fuente se conservan en `documentacion/versiones_anteriores/`. Las 20 figuras necesarias para compilar la fuente compacta están en `documentacion/figuras/`, recuperadas de las imágenes incrustadas en el PDF de Overleaf (no necesariamente los originales de alta resolución). Compilar con XeLaTeX desde `documentacion/`, con Arial disponible. Las 33 particiones omitidas en la primera publicación se restauraron desde el respaldo original y se preservaron sus huellas SHA-256. Se conserva el inventario original como registro de procedencia. No se incorporan nuevas credenciales de publicación; no se ha certificado la ausencia de información sensible en todo el historial. No publicar el material de terceros, datos, permutaciones históricas o resultados de referencia sin comprobar derechos y permisos. Mantener el repositorio privado y compartir acceso únicamente con revisores autorizados; no se asigna una licencia abierta a material ajeno.
 
-Ver [guía de publicación](documentacion/PUBLICAR_GITHUB.md) y [texto para actualizar el Anexo D](documentacion/Anexo_D_Enlace.tex) una vez exista el repositorio cargado.
+Ver [guía de actualización](documentacion/PUBLICAR_GITHUB.md) y [alcance de la verificación](documentacion/Verificacion_preparacion.json). El enlace ya está incorporado en el Anexo D de la fuente compacta.

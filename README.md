@@ -64,7 +64,7 @@ Consultar `LEEME_PRIMERO.md`; seleccionar la base en `configuracion.py`, ejecuta
 cd codigo/rbf/general
 .\INSTALAR.bat
 .\PRUEBA_RAPIDA.bat
-.\EJECUTAR_BASE.bat --base Sonar
+.\EJECUTAR_BASE.bat Sonar
 ```
 
 Usar `EJECUTAR_16.bat` solo para una nueva búsqueda completa. Heart, Segment0, Yeast4 y Waveform tienen paquetes específicos; para Titanic consultar el motor general y la variante alternativa, y conservar el registro original como fuente final. Los pilotos no son resultados definitivos.
@@ -107,6 +107,8 @@ También se puede ejecutar en Colab tras cargar esa carpeta. Las figuras se escr
 Las bases convencionales conservan las permutaciones disponibles y los índices CV10. Las excepciones de respaldo para Yeast3, Yeast4 y Segment0, y el uso de la permutación recuperada de Solar, se describen en la tesis. Los registros RBF históricos no se usan como prueba de equivalencia de protocolos. No se ha vuelto a ejecutar la experimentación durante la preparación del repositorio.
 
 ## Trazabilidad y acceso
+
+**Aviso de auditoría (9 de diciembre de 2026):** se detectaron 33 índices de particiones omitidos por reglas de exclusión y archivos de texto con saltos de línea normalizados por Git. Las reglas se corrigieron; la restauración de los bytes originales y la actualización de la tesis todavía están pendientes de aplicar desde el respaldo verificado. Los ZIP experimentales siguen disponibles. El verificador puede fallar hasta completar esa restauración.
 
 Los 27 ZIP citados en el Anexo D y los dos ZIP adicionales de Solar se conservan con los bytes originales. [Equivalencias_resultados.csv](documentacion/Equivalencias_resultados.csv) relaciona nombres originales con nombres abreviados y sus SHA-256. [Inventario.csv](documentacion/Inventario.csv) registra la procedencia de cada copia o extracción. [Verificacion_preparacion.json](documentacion/Verificacion_preparacion.json) registra controles de preparación. El inventario conserva los identificadores originales para permitir la trazabilidad.
 

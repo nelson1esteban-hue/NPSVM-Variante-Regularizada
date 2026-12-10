@@ -8,8 +8,12 @@ __pycache__/
 *.log
 .DS_Store
 Thumbs.db
-# New experiment output directories; archived original ZIP and CSV files remain tracked.
-resultados_nuevos/
-resultados_RBF_INDEPENDIENTE/
-resultados_cap6_rbf_formal/
-resultados_cap6_rbf_piloto/
+# Excluir solo nuevas ejecuciones; conservar datos/particiones y resultados archivados.
+/resultados_nuevos/
+/resultados_RBF_INDEPENDIENTE/
+/resultados_cap6_rbf_formal/
+/resultados_cap6_rbf_piloto/
+/codigo/**/resultados_nuevos/
+/codigo/**/resultados_RBF_INDEPENDIENTE/
+/codigo/**/resultados_cap6_rbf_formal/
+/codigo/**/resultados_cap6_rbf_piloto/

@@ -1,32 +1,10 @@
 {
-  "archivos_inventariados": 475,
-  "archivos_originales_inventariados": 441,
-  "particiones_json_restauradas": 33,
-  "archivos_originales_modificados_solo_documentacion": [
-    "codigo/rbf/general/LEEME_PRIMERO.md",
-    "codigo/rbf/heart/LEEME_PROTOCOLO_ORIGINAL.md",
-    "codigo/rbf/segment0/LEEME_PROTOCOLO_ORIGINAL.md",
-    "codigo/rbf/titanic_alternativo/LEEME_PROTOCOLO_ORIGINAL.md",
-    "codigo/rbf/waveform/LEEME_PROTOCOLO_ORIGINAL.md",
-    "codigo/rbf/yeast4/LEEME_PROTOCOLO_ORIGINAL.md",
-    "documentacion/Tesis.pdf",
-    "documentacion/main.tex"
-  ],
-  "archivos_resultados_zip": 29,
-  "zip_crc_comprobado": true,
-  "python_analizados": 104,
-  "errores_sintaxis": [],
+  "archivos_inventariados": 338,
   "selecciones_finales": 128,
+  "zip_resultados": 27,
+  "zip_filtrados": 8,
+  "particiones_json": 33,
   "resultados_recalculados": false,
-  "pdf_compacto_paginas_comprobacion": 173,
-  "fuente_comprobacion": "Arimo (sustituto local de Arial)",
-  "pdf_overleaf_anterior_paginas": 184,
-  "figuras_recuperadas_pdf": 20,
-  "ejecucion_modelos_desde_clon_nuevo": false,
-  "reproduccion_medica_lineal_completa": false,
-  "inventario_original": "versiones_anteriores/Inventario_original.csv",
-  "exclusiones_inventario": [
-    "documentacion/Inventario.csv",
-    "documentacion/Verificacion_preparacion.json"
-  ]
+  "commit_respaldo": "c1bbebbfb500e7b0775730d109d575162da671c6",
+  "reproduccion_medica_lineal_completa": false
 }

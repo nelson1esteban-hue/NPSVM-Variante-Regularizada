@@ -1,6 +1,0 @@
-Opcional: incorporar los MAT de datos originales que contengan X, Y y perm.
-Nombres esperados: Sonar.mat, Heart.mat, Liver.mat, Iono.mat, WBC.mat, AUS.mat,
-DIA.mat, GC.mat, Splice.mat, Solar.mat, Yeast3.mat, Yeast4.mat, Titanic.mat,
-Segment0.mat, Image.mat, Waveform.mat.
-No incorporar archivos de resultados del profesor aquí.
-Si sustituyes datos después de una corrida, conserva los resultados anteriores en otra carpeta.

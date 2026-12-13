@@ -1,44 +1,64 @@
-# Variante regularizada del modelo NPSVM
+# Variante regularizada del modelo Nonparallel Support Vector Machine (NPSVM)
 
-Nelson Esteban González Uribe — Ingeniería Civil Industrial, Universidad Diego Portales (2026).
+**Nelson Esteban González Uribe**  
+Ingeniería Civil Industrial — Universidad Diego Portales, 2026.
 
-Repositorio de entrega académica: resultados definitivos de la tesis y programas recuperados asociados a su reproducción. La disponibilidad no concede derechos de redistribución sobre materiales de terceros.
+Repositorio académico que reúne los programas de clasificación, las bases de datos y particiones experimentales, los resultados y los recursos gráficos utilizados en la investigación.
+
+## Descripción
+
+La variante propuesta incorpora una penalización cuadrática del sesgo (b²/2) en cada problema primal del NPSVM, manteniendo las restricciones y pérdidas originales. Se estudia su efecto sobre las propiedades matemáticas y el rendimiento predictivo y computacional.
+
+La evaluación comprende 16 conjuntos de datos binarios, con configuraciones lineal y no lineal (kernel RBF), validación cruzada de diez particiones (CV10) y selección de hiperparámetros por exactitud balanceada (BACCU). También se considera una aplicación a imágenes médicas con PneumoniaMNIST.
 
 ## Resultados principales
 
-| Configuración | NPSVM | NPSVM regularizado |
+| Configuración | NPSVM original | NPSVM regularizado |
 |---|---:|---:|
-| 16 bases, media BACCU lineal | 79,58 % | 80,57 % |
-| 16 bases, media BACCU RBF | 80,67 % | 82,97 % |
-| PneumoniaMNIST, BACCU lineal en prueba | 82,01 % | 82,01 % |
-| PneumoniaMNIST, BACCU RBF en prueba | 77,78 % | 77,78 % |
+| BACCU medio de 16 bases — lineal | 79,58 % | 80,57 % |
+| BACCU medio de 16 bases — RBF | 80,67 % | 82,97 % |
+| PneumoniaMNIST — lineal (prueba) | 82,01 % | 82,01 % |
+| PneumoniaMNIST — RBF (prueba) | 77,78 % | 77,78 % |
 
-La variante añade b²/2 a cada primal. La evaluación convencional usa CV10, con selección y reporte sobre los mismos pliegues; no es una evaluación externa independiente. Los contrastes exploratorios no establecen superioridad general. La aplicación médica no constituye validación clínica.
+Los contrastes exploratorios de Wilcoxon con ajuste de Holm no establecen diferencias estadísticamente significativas entre las dos formulaciones. La selección y el reporte de las bases convencionales utilizan los mismos pliegues; no constituyen una evaluación externa independiente. La aplicación médica no constituye validación clínica.
 
-## Solar y Yeast4 lineales
+## Organización del repositorio
 
-Las selecciones CV10 actualizadas corresponden a la ejecución propia con quadprog. [Resultados](resultados/lineal/solar_yeast4/mejores_CV10.csv) y [código Python alternativo](codigo/lineal/solar_yeast4). La prueba con CLARABEL no sustituye los resultados de esa ejecución. El respaldo íntegro `Resultados_Solar_Yeast4_Rescate.zip` se conserva externamente (SHA-256 `414b1b374cecfc9ab676292b86edf4d123b334d8b8d29a637280a4ea1d04c629`); el programa de preparación permite recuperar las matrices y particiones exactas. El PDF y las fuentes LaTeX anteriores requieren sincronización con el consolidado actualizado.
+| Directorio | Contenido |
+|---|---|
+| [`codigo/lineal`](codigo/lineal) | Implementaciones lineales y procedimientos de experimentación. |
+| [`codigo/rbf`](codigo/rbf) | Implementaciones con kernel RBF y paquetes específicos por base. |
+| [`codigo/solar`](codigo/solar) | Programas y utilidades para Solar. |
+| [`codigo/pneumoniamnist`](codigo/pneumoniamnist) | Programas de la aplicación médica. |
+| [`codigo/colab`](codigo/colab) | Cuadernos de experimentación y recursos gráficos. |
+| [`datos`](datos) | Datos y particiones disponibles para la evaluación. |
+| [`resultados`](resultados) | Registros experimentales, métricas, hiperparámetros y tiempos de cómputo. |
+| [`figuras`](figuras) | Figuras, imágenes y scripts de generación disponibles. |
 
-## Consultar resultados definitivos
+## Resultados y trazabilidad
 
-- [Consolidado del capítulo 5](resultados/consolidados/Capitulo_5_Resultados.csv): 128 selecciones (16 bases, dos kernels, dos modelos y dos criterios).
-- [Índice de procedencia](resultados/consolidados/Indice_selecciones.csv): identifica el ZIP y configuración de cada selección.
-- [Lineal](resultados/lineal), [RBF](resultados/rbf), [Solar](resultados/solar): registros de las corridas utilizadas en las tablas. Se mantienen historiales de rejilla, pliegues, tiempos, incidencias y checkpoints de estas corridas, incluso configuraciones no óptimas, para justificar la selección.
-- [PneumoniaMNIST](resultados/pneumoniamnist/tablas): SVM lineal en Resultados_Capitulo6, ambos NPSVM lineales en Resultados_Cap6_Geometrica, TWSVM/TBSVM lineales en Resultados_TWSVM_TBSVM, cinco modelos RBF en Resultados_Cap6_RBF.
-- [Datos y particiones](datos); [figuras y scripts](figuras); [fuente LaTeX y PDF de comprobación](documentacion).
+- [Consolidado de resultados](resultados/consolidados/Capitulo_5_Resultados.csv): 128 selecciones, correspondientes a 16 bases, dos kernels, dos formulaciones y dos criterios de selección.
+- [Índice de procedencia](resultados/consolidados/Indice_selecciones.csv): identifica los registros de origen y configuraciones seleccionadas.
+- [Resultados lineales](resultados/lineal), [RBF](resultados/rbf) y [Solar](resultados/solar).
+- [Resultados de PneumoniaMNIST](resultados/pneumoniamnist/tablas).
+- [Equivalencias de registros](documentacion/Equivalencias_resultados.csv) y [registro de depuración](documentacion/Depuracion_resultados.csv).
 
-Se eliminaron de la rama main las ejecuciones sustituidas, los pilotos archivados, las versiones antiguas y el motor alternativo de Titanic no acreditado como fuente final. Los ZIP mixtos fueron filtrados conservando solo los bloques de las bases seleccionadas y, para la primera ejecución médica, las filas SVM. Los nombres de los ZIP conservan la correspondencia con el Anexo D. Los archivos originales y sus huellas siguen disponibles en el commit anterior `c1bbebbfb500e7b0775730d109d575162da671c6`; no se reescribió el historial. [Equivalencias](documentacion/Equivalencias_resultados.csv) y [registro de depuración](documentacion/Depuracion_resultados.csv) distinguen las copias íntegras de los extractos. La depuración anterior no recalculó métricas ni modificó selecciones; la actualización de Solar y Yeast4 lineales se registra por separado. Los parámetros históricos de Solar necesarios para verificar datos y permutaciones se conservan únicamente como dependencias, no como resultados finales. Las referencias históricas de terceros se mantienen separadas por su uso contextual en la tesis, sujetas a autorización.
+Las selecciones lineales de Solar y Yeast4 corresponden a la ejecución con quadprog: [selecciones CV10](resultados/lineal/solar_yeast4/mejores_CV10.csv). En Solar, el NPSVM original dispone de 1343 configuraciones válidas de 1350; las configuraciones seleccionadas tienen diez pliegues válidos. La implementación alternativa en [Python](codigo/lineal/solar_yeast4) no sustituye esos resultados. El respaldo íntegro de esta ejecución se conserva externamente (SHA-256 `414b1b374cecfc9ab676292b86edf4d123b334d8b8d29a637280a4ea1d04c629`).
 
-## Programas y reproducción
+Se conservan las rejillas, registros por pliegue, tiempos y diagnósticos disponibles para respaldar la selección de hiperparámetros, incluidas configuraciones no óptimas. Los registros históricos de terceros se mantienen separados como referencias contextuales.
 
-Python 3.12; crear un entorno separado por paquete. Los motores recuperados no certifican identidad exacta de todos los programas históricos. No se recuperaron todos los programas originales de PneumoniaMNIST lineal; se conservan sus registros definitivos. Las pruebas rápidas sirven para verificar una instalación, no son resultados de la tesis.
+## Ejecución de los programas
 
-- [Lineal](codigo/lineal/motor_general): desde esa carpeta, ejecutar `./INSTALAR.bat`, `./PRUEBA_RAPIDA.bat`, seleccionar base en `configuracion.py` y ejecutar `./EJECUTAR.bat`. [Cuadernos recuperados](codigo/colab) documentan el flujo lineal y figuras.
-- [RBF](codigo/rbf/general): ejecutar `./INSTALAR.bat`, `./PRUEBA_RAPIDA.bat`, `./EJECUTAR_BASE.bat Sonar`. Usar los paquetes específicos Heart, Segment0, Yeast4 y Waveform para las ejecuciones correspondientes. Para Titanic se conserva el motor general; no se certifica el código exacto de esa corrida.
-- [Solar final](codigo/solar/final): ejecutar `./INSTALAR.bat`, `./VERIFICAR_DATOS.bat`, `./PRUEBA_RAPIDA.bat`, `./EJECUTAR_AMBOS.bat`.
-- [PneumoniaMNIST RBF](codigo/pneumoniamnist/rbf_ejecucion): programa exacto recuperado del ZIP final. Instalar `requirements.txt` y ejecutar `python cap6_rbf.py --modo formal --hilos 2`. El paquete hermano `rbf` conserva los lanzadores Windows.
-- [Figuras complementarias](figuras/anexos): instalar `requirements_figuras.txt` y ejecutar `python generar_figuras_anexos.py`.
+Se recomienda Python 3.12 y un entorno virtual independiente para cada paquete. En Windows, abrir PowerShell en la carpeta correspondiente y seguir los lanzadores disponibles.
 
-Para verificar los archivos sin entrenar, desde la raíz ejecutar `python verificar_repositorio.py`. Las dependencias usan rangos de versiones; no se certifica reproducibilidad bit a bit ni se han ejecutado nuevamente las rejillas desde este repositorio.
+- **[Lineal](codigo/lineal/motor_general):** ejecutar `./INSTALAR.bat` y `./PRUEBA_RAPIDA.bat`; seleccionar la base en `configuracion.py` y ejecutar `./EJECUTAR.bat`.
+- **[RBF](codigo/rbf/general):** ejecutar `./INSTALAR.bat`, `./PRUEBA_RAPIDA.bat` y, por ejemplo, `./EJECUTAR_BASE.bat Sonar`. Usar los paquetes específicos para Heart, Segment0, Yeast4 y Waveform.
+- **[Solar](codigo/solar/final):** ejecutar `./INSTALAR.bat`, `./VERIFICAR_DATOS.bat`, `./PRUEBA_RAPIDA.bat` y `./EJECUTAR_AMBOS.bat` según el protocolo de ese paquete.
+- **[PneumoniaMNIST RBF](codigo/pneumoniamnist/rbf_ejecucion):** instalar las dependencias de `requirements.txt` y ejecutar `python cap6_rbf.py --modo formal --hilos 2`.
+- **[Figuras complementarias](figuras/anexos):** instalar las dependencias de `requirements_figuras.txt` y ejecutar `python generar_figuras_anexos.py`.
 
-El PDF `documentacion/Tesis.pdf` corresponde a la compilación compacta local con Arimo como sustituto de Arial. Debe reemplazarse por el PDF definitivo de Overleaf cuando esté disponible. Las figuras se recuperaron del PDF previo. Confirmar permisos de publicación y acceso para revisores antes de entregar.
+Para verificar los archivos disponibles sin entrenar modelos, ejecutar desde la raíz `python verificar_repositorio.py`. Las pruebas rápidas comprueban la instalación y no corresponden a resultados definitivos.
+
+## Alcance de la reproducción
+
+Los programas recuperados no certifican la identidad exacta de todas las ejecuciones históricas. En particular, no se dispone de todos los programas originales de PneumoniaMNIST lineal ni se acredita el código exacto de la corrida de Titanic; se conservan los registros disponibles. Las dependencias emplean rangos de versiones y no se garantiza la reproducción bit a bit. Los materiales de terceros están sujetos a sus condiciones de uso y permisos de redistribución.

@@ -1,0 +1,33 @@
+Kernel,Base,Modelo,Seleccion,BACCU_pct_tabla,Procedencia_tabla,BACCU_pct_ejecucion_propia_GitHub,Fuente
+Lineal,Sonar,NPSVM,BACCU,81.02272727272727,Ejecucion propia,81.02272727272727,resultados/consolidados/Capitulo_5_Resultados.csv
+Lineal,Sonar,NPSVM_mod,BACCU,79.9848484848485,Ejecucion propia,79.9848484848485,resultados/consolidados/Capitulo_5_Resultados.csv
+Lineal,Heart,NPSVM,BACCU,86,Ejecucion propia,86,resultados/consolidados/Capitulo_5_Resultados.csv
+Lineal,Heart,NPSVM_mod,BACCU,85.75,Ejecucion propia,85.75,resultados/consolidados/Capitulo_5_Resultados.csv
+Lineal,Liver,NPSVM,BACCU,67.14285714285715,Ejecucion propia,67.14285714285715,resultados/consolidados/Capitulo_5_Resultados.csv
+Lineal,Liver,NPSVM_mod,BACCU,67.30952380952381,Ejecucion propia,67.30952380952381,resultados/consolidados/Capitulo_5_Resultados.csv
+Lineal,Iono,NPSVM,BACCU,86.2995337995338,Ejecucion propia,86.2995337995338,resultados/consolidados/Capitulo_5_Resultados.csv
+Lineal,Iono,NPSVM_mod,BACCU,85.53030303030302,Ejecucion propia,85.53030303030302,resultados/consolidados/Capitulo_5_Resultados.csv
+Lineal,WBC,NPSVM,BACCU,97.96320346320346,Ejecucion propia,97.96320346320346,resultados/consolidados/Capitulo_5_Resultados.csv
+Lineal,WBC,NPSVM_mod,BACCU,97.72907647907648,Ejecucion propia,97.72907647907648,resultados/consolidados/Capitulo_5_Resultados.csv
+Lineal,AUS,NPSVM,BACCU,87.07052370380043,Ejecucion propia,87.07052370380043,resultados/consolidados/Capitulo_5_Resultados.csv
+Lineal,AUS,NPSVM_mod,BACCU,86.83768664838274,Ejecucion propia,86.83768664838274,resultados/consolidados/Capitulo_5_Resultados.csv
+Lineal,DIA,NPSVM,BACCU,73.89202279202279,Ejecucion propia,73.89202279202279,resultados/consolidados/Capitulo_5_Resultados.csv
+Lineal,DIA,NPSVM_mod,BACCU,74.097150997151,Ejecucion propia,74.097150997151,resultados/consolidados/Capitulo_5_Resultados.csv
+Lineal,GC,NPSVM,BACCU,70.8809523809524,Ejecucion propia,70.8809523809524,resultados/consolidados/Capitulo_5_Resultados.csv
+Lineal,GC,NPSVM_mod,BACCU,71.0952380952381,Ejecucion propia,71.0952380952381,resultados/consolidados/Capitulo_5_Resultados.csv
+Lineal,Splice,NPSVM,BACCU,81.71436843968355,Ejecucion propia,81.71436843968355,resultados/consolidados/Capitulo_5_Resultados.csv
+Lineal,Splice,NPSVM_mod,BACCU,81.71436843968355,Ejecucion propia,81.71436843968355,resultados/consolidados/Capitulo_5_Resultados.csv
+Lineal,Solar,NPSVM,BACCU,62.79,Referencia del profesor,50,referencias_historicas/Resumen_SVM_TWSVM_NPSVM.xlsx hoja BACCU C6:R11 (valor publicado redondeado)
+Lineal,Solar,NPSVM_mod,BACCU,71.69,Referencia del profesor,62.0178286625655,referencias_historicas/Resumen_SVM_TWSVM_NPSVM.xlsx hoja BACCU C6:R11 (valor publicado redondeado)
+Lineal,Yeast3,NPSVM,BACCU,89.9565258690545,Ejecucion propia,89.9565258690545,resultados/consolidados/Capitulo_5_Resultados.csv
+Lineal,Yeast3,NPSVM_mod,BACCU,89.7973412079223,Ejecucion propia,89.7973412079223,resultados/consolidados/Capitulo_5_Resultados.csv
+Lineal,Yeast4,NPSVM,BACCU,74.74,Referencia del profesor,50.06993006993007,referencias_historicas/Resumen_SVM_TWSVM_NPSVM.xlsx hoja BACCU C6:R11 (valor publicado redondeado)
+Lineal,Yeast4,NPSVM_mod,BACCU,81.45,Referencia del profesor,83.75233797952862,referencias_historicas/Resumen_SVM_TWSVM_NPSVM.xlsx hoja BACCU C6:R11 (valor publicado redondeado)
+Lineal,Titanic,NPSVM,BACCU,70.8306878932056,Ejecucion propia,70.8306878932056,resultados/consolidados/Capitulo_5_Resultados.csv
+Lineal,Titanic,NPSVM_mod,BACCU,70.8306878932056,Ejecucion propia,70.8306878932056,resultados/consolidados/Capitulo_5_Resultados.csv
+Lineal,Segment0,NPSVM,BACCU,99.51330910739901,Ejecucion propia,99.51330910739901,resultados/consolidados/Capitulo_5_Resultados.csv
+Lineal,Segment0,NPSVM_mod,BACCU,99.6922805138837,Ejecucion propia,99.6922805138837,resultados/consolidados/Capitulo_5_Resultados.csv
+Lineal,Image,NPSVM,BACCU,50.97337353657579,Ejecucion propia,50.97337353657579,resultados/consolidados/Capitulo_5_Resultados.csv
+Lineal,Image,NPSVM_mod,BACCU,57.3612527486756,Ejecucion propia,57.3612527486756,resultados/consolidados/Capitulo_5_Resultados.csv
+Lineal,Waveform,NPSVM,BACCU,87.00852533053262,Ejecucion propia,87.00852533053262,resultados/consolidados/Capitulo_5_Resultados.csv
+Lineal,Waveform,NPSVM_mod,BACCU,87.04627616813585,Ejecucion propia,87.04627616813585,resultados/consolidados/Capitulo_5_Resultados.csv

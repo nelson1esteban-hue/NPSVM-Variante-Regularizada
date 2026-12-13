@@ -1,0 +1,22 @@
+{
+  "Solar": {
+    "fuente": "Resultados_Solar_Yeast4_Rescate.zip:Resultados_Lineales_MATLAB_CV10_v2/Solar/NPSVM_mod/checkpoint_1.mat",
+    "verificacion": "X, Y y perm coinciden exactamente con los archivos de datos de Auditoria_MATLAB_Solar_Yeast4.zip",
+    "origen": "Zenodo solar_flare_m0; perm historica recuperada; equivalencia MAT original no acreditada",
+    "hashes": {
+      "X": "1e0bd894caa88befe07299c58294eb48cd5c4d49dabaabe9a35d166363c2c98e",
+      "y": "d5593ab2a9325863fa3ae5a2a814b56b8eb47c73ac4ee3b6f686bfcea1e99056",
+      "perm_1": "11ce12cb0cbc9ace08fbc1894f645c1cb85f77d6c1cf452ee6c04863114432f3"
+    }
+  },
+  "Yeast4": {
+    "fuente": "Resultados_Solar_Yeast4_Rescate.zip:Resultados_Lineales_MATLAB_CV10_v2/Yeast4/NPSVM_mod/checkpoint_1.mat",
+    "verificacion": "X, Y y perm coinciden exactamente con los archivos de datos de Auditoria_MATLAB_Solar_Yeast4.zip",
+    "origen": "Datos del diagnostico; perm previa Python, no historica acreditada",
+    "hashes": {
+      "X": "5c055cf5aa327c411397153c508b0a78e32fa56797d60159e2f64482a1b20f4d",
+      "y": "5eb78e4ae9702517c482fd24d52a3975dd2ef20753fd7da5f6770256ea707bbb",
+      "perm_1": "c84995ee9de6fe76df2df0624d5bb24b667add871759812fc1d0e2967d265034"
+    }
+  }
+}

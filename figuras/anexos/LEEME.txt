@@ -1,37 +1,31 @@
-ANEXOS CORREGIDOS — TESIS NPSVM (versión 18)
+FIGURAS EXPERIMENTALES — TESIS NPSVM
 
-OVERLEAF (opción recomendada)
-1. Conserva una copia de seguridad de tu proyecto.
-2. Sustituye el contenido del main.tex actual por main_corregido.tex.
-   Este archivo contiene los siete capítulos y los anexos integrados.
-   No añadas \input{Anexos_Completos} si usas esta opción.
-3. Sube las cinco imágenes PNG a figuras/anexos/, respetando la ruta.
-   No elimines las imágenes de los capítulos 2, 3 y 6 ni el logo.
-4. Compila dos veces.
-
-ALTERNATIVA: si has editado main.tex desde la versión 18, conserva tus cambios.
-Agrega \usepackage{listings} al preámbulo y reemplaza únicamente desde
-\appendix hasta antes de \end{document} con Anexos_Completos.tex.
-Sube las mismas cinco imágenes.
-
-PYTHON
-Descomprime el ZIP y abre su carpeta en VS Code. Ejecuta:
+Python (VS Code o Colab)
     python -m pip install -r requirements_figuras.txt
     python generar_figuras_anexos.py
-El script genera las cinco imágenes en figuras/anexos/ sin entrenar modelos.
-Los cuatro CSV de datos_figuras/ contienen los campos necesarios, extraídos
-sin modificar las métricas de las fuentes existentes:
-- metricas_cv10.csv: 64 filas elegidas por BACCU del consolidado final.
-- solar_lineal.csv y solar_rbf.csv: 2700 configuraciones formales cada uno,
-  extraídas del ZIP original de Solar, excluyendo pilotos.
-- pneumonia_confusion.csv: 10 filas con recuentos de las tablas de prueba
-  del capítulo 6, versión 18. Sensibilidad y especificidad se recalculan
-  a partir de los recuentos (sin redondeo intermedio).
-Los archivos originales de resultados se conservan intactos. Las copias CSV
-son subconjuntos para generar figuras, no reemplazan los historiales.
-Los nombres abreviados del Anexo D no son enlaces de descarga.
 
-VERIFICACIÓN
-Compilación independiente de los cuatro anexos con el preámbulo original
-más listings; no se compiló la tesis completa porque las demás imágenes
-se encuentran en el proyecto Overleaf del usuario.
+Ejecutar desde la carpeta figuras/anexos del repositorio. En Colab,
+clonar la rama solar-yeast4-lineal y ejecutar el script de la misma manera.
+No se entrenan modelos.
+
+Las cuatro figuras actualizadas se generan como JPG y PNG en figuras/anexos/
+relativo a la carpeta del script: Baccu_diferencias, accu_diferencias,
+f1_diferencias y solar_lineal. Usar los JPG en el proyecto Overleaf.
+La regeneración de solar_rbf.png y pneumonia_sens_esp.png conserva los
+datos y la escala originales.
+
+Datos de entrada:
+- metricas_cv10.csv: 64 selecciones por BACCU del consolidado del capítulo 5;
+  actualizadas únicamente las cuatro selecciones lineales de Solar y Yeast4.
+- solar_lineal.csv: 450 máximos de BACCU (15 x 15 por modelo), sobre los
+  valores de epsilon con CV10 completa. Se obtienen de los historiales
+  originales de la ejecución propia en Resultados_Solar_Yeast4_Rescate.zip
+  (1343 configuraciones válidas NPSVM, 1350 NPSVM_mod).
+  Se guardan hasta 10 decimales para la visualización, sin alterar
+  las selecciones ni las métricas originales del estudio.
+- solar_rbf.csv: las 2700 configuraciones originales sin modificaciones.
+- pneumonia_confusion.csv: recuentos originales del capítulo 6.
+
+Los CSV de visualización no sustituyen los historiales de entrenamiento.
+Los binarios previamente publicados en GitHub no se regeneran al modificar
+el script; ejecutar el script para obtener las figuras actualizadas.
